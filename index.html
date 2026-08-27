@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions</title>
+</head>
+<body>
+
+    <h2>Types of Functions in JavaScript</h2>
+
+    <button onclick="showResults()">Click Me</button>
+
+    <p id="output"></p>
+
+    <script>
+
+        // 1. Function Declaration
+        function greet(name) {
+            return "Hello " + name;
+        }
+
+
+        // 2. Function Definition
+        function add(a, b) {
+            return a + b;
+        }
+
+
+        // 3. Arrow Function
+        const multiply = (a, b) => {
+            return a * b;
+        };
+
+
+        // Display the results
+        function showResults() {
+
+            let result1 = greet("John");
+            let result2 = add(10, 20);
+            let result3 = multiply(5, 4);
+
+            document.getElementById("output").innerHTML =
+                "1. Function Declaration: " + result1 + "<br>" +
+                "2. Function Definition: 10 + 20 = " + result2 + "<br>" +
+                "3. Arrow Function: 5 × 4 = " + result3;
+        }
+
+    </script>
+
+</body>
+</html>
